@@ -13,32 +13,32 @@ We're an AI technology company from Surabaya, Indonesia, building synthetic huma
 
 ## Featured Projects
 
-### Kinov AI
+### GTS — Global Testing System
 
-Remtekindo is the research core. Kinov AI is the product built on that research.
+An assessment-first online testing platform: take a timed test paper, get an instant predicted score with a CEFR level and a per-part breakdown, and track progress, streaks, and weak areas per material. English comes first — TOEIC Listening & Reading today, with TOEFL and IELTS materials planned — and more subjects are on the roadmap. GTS is live on Google Play in Indonesia since December 2026. It is a test-prep product, not a course app, and is not affiliated with or endorsed by ETS.
 
-- **Saga** — Synthetic consumer / market simulation. Our primary delivery product, in development.
-- **Gama** — Policy-impact simulation, in development.
+Repo: [remtekindo/gts](https://github.com/remtekindo/gts)
 
-Product site: [kinov.id](https://kinov.id)
+### Face Smash
 
-### spy_videocam
-
-Turn your old Android phone into a CCTV camera.
-
-Repo: [remtekindo/spy_videocam](https://github.com/remtekindo/spy_videocam)
-
-### facesmash
-
-A Python project, in the open on this profile.
+Anti-AI-facial-recognition for everyday photos. Upload a photo and get back a visually near-identical image whose face embedding is pushed far away from your identity, so AI scrapers and face-search engines can't match it back to you. The cloaking engine optimises against an ensemble of three face-recognition models, then verifies the final photo on held-out models under real upload transforms. Built for the Google Cloud AI Builders Cup 2026 (JAPAC). Honest limits: it breaks identity matching, not face detection, and it has been tested on open-source recognisers only — no claim against commercial systems.
 
 Repo: [remtekindo/facesmash](https://github.com/remtekindo/facesmash)
 
 ## Private / In-progress
 
-### Synthetic-human research
+### Remtekindo — synthetic-human research core
 
-Full focus since August 2026: building and testing synthetic populations for market and policy simulation, with Saga and Gama as the two Kinov AI products.
+Remtekindo is the research core: we build synthetic humans — simulated populations whose composition is validated against official population statistics, with inferred behaviour labelled as estimated rather than presented as observation. Indonesia is the first population; the architecture is designed so each country gets its own population core. The engine, population pool, and internal admin panel are in active private development, and other products consume the population through an API rather than modifying the core.
+
+### Kinov AI — decision simulation
+
+Kinov AI is the product built on Remtekindo's research: see the impact of a decision before you execute it. It is in active development at [kinov.id](https://kinov.id), with two simulation products:
+
+- **Saga** — synthetic consumer / market simulation. Test a product, price, or offer against simulated respondents and get a report with response breakdowns and reasons, before spending real money. Live for trial.
+- **Gama** — policy-impact simulation for researchers, academics, and policy teams. Test a policy design — for example a transport subsidy or social assistance (BLT) scheme — against a simulated population and see who is helped, who is missed, and how people respond. Available through trial and contract access, academic users first.
+
+Current work focuses on expanding regional population coverage, improving report quality, and adding AI-assisted discussion of simulation results.
 
 ### Other work
 
