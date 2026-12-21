@@ -17,7 +17,7 @@ We're an AI technology company from Surabaya, Indonesia, building synthetic huma
 
 🏆 **Built for the Meta Global AI Developer Hackathon 2026.**
 
-A multi-subject online testing platform — English first, more subjects later. Take a timed test paper and get an instant predicted score with a CEFR level and a per-part breakdown, instead of sitting through theory lessons. Standalone repo, hackathon work only.
+A multi-subject online testing platform — English first, more subjects later. Take a timed test paper and get an instant predicted score with a CEFR level and a per-part breakdown, instead of sitting through theory lessons. Standalone hackathon repo.
 
 Repo: [remtekindo/gts](https://github.com/remtekindo/gts)
 
