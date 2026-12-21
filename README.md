@@ -15,13 +15,17 @@ We're an AI technology company from Surabaya, Indonesia, building synthetic huma
 
 ### GTS — Global Testing System
 
-An assessment-first online testing platform: take a timed test paper, get an instant predicted score with a CEFR level and a per-part breakdown, and track progress, streaks, and weak areas per material. English comes first — TOEIC Listening & Reading today, with TOEFL and IELTS materials planned — and more subjects are on the roadmap. GTS is live on Google Play in Indonesia since December 2026. It is a test-prep product, not a course app, and is not affiliated with or endorsed by ETS.
+🏆 **Built for the Meta Global AI Developer Hackathon 2026.**
+
+A multi-subject online testing platform — English first, more subjects later. Take a timed test paper and get an instant predicted score with a CEFR level and a per-part breakdown, instead of sitting through theory lessons. Standalone repo, hackathon work only.
 
 Repo: [remtekindo/gts](https://github.com/remtekindo/gts)
 
 ### Face Smash
 
-Anti-AI-facial-recognition for everyday photos. Upload a photo and get back a visually near-identical image whose face embedding is pushed far away from your identity, so AI scrapers and face-search engines can't match it back to you. The cloaking engine optimises against an ensemble of three face-recognition models, then verifies the final photo on held-out models under real upload transforms. Built for the Google Cloud AI Builders Cup 2026 (JAPAC). Honest limits: it breaks identity matching, not face detection, and it has been tested on open-source recognisers only — no claim against commercial systems.
+🏆 **Built for the Google Cloud AI Builders Cup 2026 (JAPAC).**
+
+Anti-AI-facial-recognition for everyday photos: upload a photo, get back a visually near-identical image whose face embedding is pushed far away from your identity — so AI scrapers and face-search engines can't match it back to you.
 
 Repo: [remtekindo/facesmash](https://github.com/remtekindo/facesmash)
 
